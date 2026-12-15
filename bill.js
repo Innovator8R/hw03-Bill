@@ -1,4 +1,4 @@
-// bill.js - split the bill between friends
+// bill.js - split the bill between friendss
 const billText = "87";
 const friends = 4;
 const wallet = 25;
